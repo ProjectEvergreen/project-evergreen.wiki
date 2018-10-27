@@ -1,6 +1,8 @@
 ![](https://s3.amazonaws.com/uploads.thegreenhouse.io/project-evergreen/logo-small.png)
 
 # Welcome to the Project Evergreen wiki!
+> **Note**: wiki docs moved and maintained to [create-evergreen-app](https://github.com/ProjectEvergreen/create-evergreen-app/wiki)
+
 This wiki aims to provide a documentation hub for all useful aspects of maintaining a modern "evergreen" web application.  Please [reach out](https://twitter.com/PrjEvergreen) or open an issue if you have any questions, thoughts or feedback; we would love to hear from you! 👋
 
 #### tl;dr
