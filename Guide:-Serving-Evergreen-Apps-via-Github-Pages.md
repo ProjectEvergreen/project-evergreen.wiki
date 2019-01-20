@@ -1,5 +1,3 @@
-# Guide: Serving Evergreen Apps via Github Pages
-
 ## Table of Contents
 
 * [Quick Setup - Evergreen Scripts](#quick-setup--evergreen-scripts)
