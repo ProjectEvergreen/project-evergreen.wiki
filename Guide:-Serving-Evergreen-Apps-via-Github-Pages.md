@@ -11,11 +11,6 @@
   * [404 redirect and index state](#404-redirect-and-index-state)
   * [Add build script](#add-build-script)
 
-We assume your current directory is within the application
-```
-cd my-app
-```
-
 ## Quick Setup - Evergreen Scripts
 
 Evergreen Scripts is a module of scripts built specifically for extending the functionality of evergreen applications. One of those scripts is the `gh-pages` serve script.
@@ -163,6 +158,6 @@ Finally to make sure our builds are copied into our worktree(`dist`) folder afte
 
 ```
 "scripts": {
-  "gh-pages": "npm run build && git -C dist rm -rf . && cp -r ./public/. ./dist/ && git -C dist add . && git -C commit -m "Updating gh-pages && git -C dist push origin gh-pages",
+  "gh-pages": "npm run build && git -C dist rm -rf . && cp -r ./public/. ./dist/ && git -C dist add . && git -C commit -m 'Updating gh-pages' && git -C dist push origin gh-pages",
 }
 ```
